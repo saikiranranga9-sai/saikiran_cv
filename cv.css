@@ -1,0 +1,277 @@
+/* ============================================================
+   cv.css – Professional stylesheet for Alex Morgan's CV
+   ============================================================ */
+
+/* ── Reset & base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #2d2d2d;
+  background: #f0f2f5;
+}
+
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ── Page wrapper ── */
+.page {
+  max-width: 860px;
+  margin: 40px auto;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* ── Header / hero ── */
+.header {
+  background: #1e3a5f;
+  color: #fff;
+  padding: 40px 48px 36px;
+  display: flex;
+  align-items: center;
+  gap: 36px;
+}
+
+.avatar {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid rgba(255, 255, 255, 0.35);
+  background: #2e5080;
+  object-fit: cover;
+  object-position: center top;
+  flex-shrink: 0;
+}
+
+.header-text h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.header-text .role {
+  font-size: 1.05rem;
+  color: #93c5fd;
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+.contact-row {
+  margin-top: 14px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  font-size: 0.88rem;
+  color: #cbd5e1;
+}
+
+.contact-row span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.contact-row a {
+  color: #93c5fd;
+}
+
+/* ── Two-column body ── */
+.body {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+}
+
+/* ── Sidebar ── */
+.sidebar {
+  background: #f8fafc;
+  border-right: 1px solid #e2e8f0;
+  padding: 36px 28px;
+}
+
+/* ── Main content ── */
+.main {
+  padding: 36px 40px;
+}
+
+/* ── Section shared styles ── */
+.section {
+  margin-bottom: 32px;
+}
+
+.section:last-child {
+  margin-bottom: 0;
+}
+
+.section-title {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #2563eb;
+  border-bottom: 2px solid #dbeafe;
+  padding-bottom: 5px;
+  margin-bottom: 16px;
+}
+
+/* ── Skill bars ── */
+.skill-group {
+  margin-bottom: 14px;
+}
+
+.skill-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.skill-bar-wrap {
+  background: #e2e8f0;
+  border-radius: 99px;
+  height: 7px;
+  margin-bottom: 4px;
+}
+
+.skill-bar {
+  height: 7px;
+  border-radius: 99px;
+  background: #2563eb;
+}
+
+/* ── Tags ── */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.tag {
+  background: #dbeafe;
+  color: #1e40af;
+  font-size: 0.78rem;
+  padding: 3px 10px;
+  border-radius: 99px;
+  font-weight: 500;
+}
+
+/* ── Languages ── */
+.lang-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  margin-bottom: 8px;
+}
+
+.lang-item .level {
+  color: #64748b;
+  font-style: italic;
+  font-size: 0.82rem;
+}
+
+/* ── Experience & Education entries ── */
+.entry {
+  margin-bottom: 22px;
+}
+
+.entry:last-child {
+  margin-bottom: 0;
+}
+
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.entry-header h3 {
+  font-size: 0.97rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.entry-header .date {
+  font-size: 0.78rem;
+  color: #fff;
+  background: #2563eb;
+  padding: 2px 9px;
+  border-radius: 99px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  align-self: flex-start;
+  margin-top: 2px;
+}
+
+.entry .company,
+.entry .degree {
+  font-size: 0.88rem;
+  color: #2563eb;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.entry ul {
+  padding-left: 18px;
+}
+
+.entry ul li {
+  font-size: 0.88rem;
+  color: #475569;
+  margin-bottom: 4px;
+}
+
+/* ── Summary / Profile ── */
+.summary p {
+  font-size: 0.92rem;
+  color: #475569;
+  line-height: 1.75;
+}
+
+/* ── Print styles ── */
+@media print {
+  body {
+    background: #fff;
+  }
+
+  .page {
+    box-shadow: none;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+/* ── Responsive – small screens ── */
+@media (max-width: 640px) {
+  .header {
+    flex-direction: column;
+    padding: 28px 24px;
+  }
+
+  .body {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  .main {
+    padding: 28px 24px;
+  }
+}
